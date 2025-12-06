@@ -1,0 +1,50 @@
+{
+  "Иркутск": {
+    "temperature": -15.5,
+    "description": "ясно",
+    "windSpeed": 3.2,
+    "windDeg": 180
+  },
+  "Москва": {
+    "temperature": -5.0,
+    "description": "облачно с прояснениями",
+    "windSpeed": 4.5,
+    "windDeg": 270
+  },
+  "Санкт-Петербург": {
+    "temperature": -2.0,
+    "description": "пасмурно",
+    "windSpeed": 6.1,
+    "windDeg": 315
+  },
+  "Новосибирск": {
+    "temperature": -18.0,
+    "description": "небольшой снег",
+    "windSpeed": 2.8,
+    "windDeg": 90
+  },
+  "Екатеринбург": {
+    "temperature": -12.0,
+    "description": "ясно",
+    "windSpeed": 3.5,
+    "windDeg": 45
+  },
+  "Казань": {
+    "temperature": -8.0,
+    "description": "облачно",
+    "windSpeed": 4.0,
+    "windDeg": 225
+  },
+  "Владивосток": {
+    "temperature": -10.0,
+    "description": "ясно",
+    "windSpeed": 5.5,
+    "windDeg": 0
+  },
+  "Сочи": {
+    "temperature": 8.0,
+    "description": "дождь",
+    "windSpeed": 7.2,
+    "windDeg": 135
+  }
+}

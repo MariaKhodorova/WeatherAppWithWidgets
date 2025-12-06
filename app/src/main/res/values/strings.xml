@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="app_title">Погодное приложение</string>
+    <string name="select_city">Выберите город:</string>
+    <string name="temperature_scale">Шкала температуры:</string>
+    <string name="celsius">Цельсий (°C)</string>
+    <string name="fahrenheit">Фаренгейт (°F)</string>
+    <string name="wind_info">Информация о ветре</string>
+    <string name="show_wind_direction">Показать направление ветра</string>
+    <string name="loading">Загрузка...</string>
+
+    <!-- Список городов -->
+    <string-array name="cities_array">
+        <item>Иркутск</item>
+        <item>Москва</item>
+        <item>Санкт-Петербург</item>
+        <item>Новосибирск</item>
+        <item>Екатеринбург</item>
+        <item>Казань</item>
+        <item>Владивосток</item>
+        <item>Сочи</item>
+    </string-array>
+</resources>
